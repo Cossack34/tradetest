@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/Indigo.Application/Indigo.Application.csproj" />
+  <Project Path="src/Indigo.Domain/Indigo.Domain.csproj" />
+  <Project Path="src/Indigo.ExchangeSimulator/Indigo.ExchangeSimulator.csproj" />
+  <Project Path="src/Indigo.Infrastructure/Indigo.Infrastructure.csproj" />
+  <Project Path="src/Indigo.Worker/Indigo.Worker.csproj" />
+  <Project Path="tests/Indigo.Application.Tests/Indigo.Application.Tests.csproj" />
+  <Project Path="tests/Indigo.Infrastructure.Tests/Indigo.Infrastructure.Tests.csproj" />
+</Solution>
